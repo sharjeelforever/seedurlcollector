@@ -1,0 +1,8 @@
+{
+    "target": "ulta.com",
+    "patterns": ["/shop/"],
+    "productPatterns": ["/p/"],
+    "selectors": {
+        "categories": "a[href*='/shop/']"
+    }
+}
